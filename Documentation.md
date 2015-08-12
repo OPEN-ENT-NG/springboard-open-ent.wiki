@@ -1,0 +1,7 @@
+# Documentation
+
+## Installation
+
+## Configuration
+
+## Personnalisation
