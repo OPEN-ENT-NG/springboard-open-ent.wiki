@@ -26,9 +26,10 @@
 * Dans la catégorie "Custom Icons" les icônes sélectionnées peuvent être éditées en cliquant sur le petit crayon qui apparait au survol, ou en utilisant les onglets.
 
 
-+ **Le nom de class css. Attention ! Problème de contournement des doublon identique au code Hex. Cependant dans notre cas les classes n’ont que peu d’importances, hormis la création dynamique d’un tableau.**
+* **Il est possible de modifier le nom de class css. Attention ! Problème de contournement des doublon (identique au code Hex décrit plus bas). Le nom par defaut est celui du fichier svg. si ce nom est déjà attribué, c'est le nom de l'élément antérieur qui sera modifié d'office. 
+Cependant dans notre cas les classes n’ont que peu d’importances, hormis le cas de la création dynamique d’un tableau.**
 
-+ **Le code HEX, qui à mon sens ne devrait jamais être modifié. 
+* **Editer le code HEX (qui à mon sens ne devrait jamais être modifié.)
 Celui qui est attribué d’office semble bon.
 En effet, le système de contournement des doublons est problématique: 
 Rien ne me notifie si j’attribue un code Hex existant à une icône.
