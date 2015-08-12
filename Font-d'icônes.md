@@ -1,4 +1,4 @@
-####[L’API Fontello ](https://github.com/fontello/fontello#developers-api)
+####[Voir L’API Fontello ](https://github.com/fontello/fontello#developers-api)
 
 ## Créer le document SVG avec illustrator CC 
 
