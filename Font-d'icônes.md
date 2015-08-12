@@ -35,3 +35,53 @@ En effet, le système de contournement des doublons est problématique:
 Rien ne me notifie si j’attribue un code Hex existant à une icône.
 C’est le code antérieur qui est automatiquement modifié pour éviter le doublon. 
 L’ideal serait d’empêcher la validation en notifiant le doublon.**
+
+* Déterminer des Keywords, utiles pour faciliter les recherches
+
+* cliquer sur "Download Webfont"
+
+## Ajouter des icônes svg à une police Fontello existante
+
+
+Sur Fontello, charger la font existante à laquelle l’on souhaite ajouter de nouveaux caractères :
+* Aller sur fontello.com
+* S’assurer que la zone "Custom Icons" est vide
+* S’assurer qu’aucune icône de la page n’est sélectionnée
+* Cliquer sur le bouton d’outil (clé à molette) > Import
+* Importer le fichier "config.json" du plus récent répertoire de la police Fontello  > ma_police/ fontello/ config.json
+
+Dans "Custom icons" sont désormais affichés les caractères propres à la font importée.
+Ceux sélectionnés sont ceux qui seront disponible via cette font. Il est en effet possible de collecter des caractères personnalisés dans une font, mais de choisir de ne pas les activer.
+Des caractères des autres sections de la page peuvent être présélectionnés. Cela signifie qu’ils sont utilisés dans la font personnalisée, bien qu’importés depuis ces autres plateformes. 
+
+Il est donc possible d’ajouter à la font des icônes de ces plateformes en les sélectionnant.
+Pour en importer des personnalisées :
+* Glisser déposer les fichiers svg dans la fenêtre du site
+* Les nouvelles icônes viennent automatiquement s’ajouter à la suite des "Custom icons". Sélectionner celles qui devront être activés.
+* Eviter de changer les codes Hex.
+* Etre inventif pour éviter les problèmes liés aux doublon de noms (classes).
+
+* > "Download Webfont"
+
+## Modification d'une icône
+
+* Il est nécessaire de faire un ajout du nouveau svg
+* Noter le code HEX + mot clés et nom de l’icône à remplacer
+* Supprimer l'ancienne icône
+* Reporter le code HEX  + mot clés et nom de l'ancienne sur la nouvelle icône
+* Sélectionner l’icône pour l’intégrer à la police
+
+* > Download Webfont
+
+## Integration au Springboard
+
+* Dans le html localiser ou créer la balise qui portera l’icône.
+* Dans le css:
+
+`ma_balise.ma_classe{ 
+  .mixin_stylant_les_icones; // pour font-family etc… 
+}
+ mabalise.maclasse::before{ 
+  content:"/code_hex_icone";
+} 
+`
