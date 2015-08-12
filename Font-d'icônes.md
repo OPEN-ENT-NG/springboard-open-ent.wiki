@@ -1,8 +1,8 @@
-##[L’API Fontello ](https://github.com/fontello/fontello#developers-api)
+###[L’API Fontello ](https://github.com/fontello/fontello#developers-api)
 
-##[Doc pour utiliser le site fontello.com](https://github.com/fontello/fontello/wiki/Help)
+###[Doc pour utiliser le site fontello.com](https://github.com/fontello/fontello/wiki/Help)
 
-##[Paramètres lors de la création de l’icône (via illustrator ou autre)](https://github.com/fontello/fontello/wiki/How-to-use-custom-images#importing-svg-images)
+###[Paramètres lors de la création de l’icône (via illustrator ou autre)](https://github.com/fontello/fontello/wiki/How-to-use-custom-images#importing-svg-images)
 
 
 ## Créer le document SVG avec illustrator CC 
