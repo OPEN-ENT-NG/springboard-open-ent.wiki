@@ -1,11 +1,8 @@
 ####[L’API Fontello ](https://github.com/fontello/fontello#developers-api)
 
-####[Doc pour utiliser le site fontello.com](https://github.com/fontello/fontello/wiki/Help)
-
-####[Paramètres lors de la création de l’icône (via illustrator ou autre)](https://github.com/fontello/fontello/wiki/How-to-use-custom-images#importing-svg-images)
-
-
 ## Créer le document SVG avec illustrator CC 
+
+[Paramètres lors de la création de l’icône (via illustrator ou autre)](https://github.com/fontello/fontello/wiki/How-to-use-custom-images#importing-svg-images)
 
 * Le dessin doit se situer centré dans un plan de travail carré, idéalement de 500px x 500px ou plus.
 * Si cette icône viens s’ajouter à une collection déjà existante, utiliser de préférence le même plan de travail.
@@ -18,6 +15,8 @@
 * Enregistrer-sous au format svg, choisir svg 1.1
 
 ## Créer une police personnalisée Fontello
+
+[Doc pour utiliser le site fontello.com](https://github.com/fontello/fontello/wiki/Help)
 
 * Aller sur fontello.com
 * Glisser déposer les fichiers svg dans la fenêtre du site
