@@ -25,13 +25,12 @@
 * Il est possible d’y ajouter aussi des caractères parmi ceux présentés dans les autres sections, ce sont des caractères conçus par d’autres plateformes célèbres. Il suffit pour cela de les sélectionner.
 * Dans la catégorie "Custom Icons" les icônes sélectionnées peuvent être éditées en cliquant sur le petit crayon qui apparait au survol, ou en utilisant les onglets.
 
-**
-* Le nom de class css. Attention ! Problème de contournement des doublon identique au code Hex. Cependant dans notre cas les classes n’ont que peu d’importances, hormis la création dynamique d’un tableau.
 
-* Le code HEX, qui à mon sens ne devrait jamais être modifié. 
+* **Le nom de class css. Attention ! Problème de contournement des doublon identique au code Hex. Cependant dans notre cas les classes n’ont que peu d’importances, hormis la création dynamique d’un tableau.**
+
+* **Le code HEX, qui à mon sens ne devrait jamais être modifié. 
 Celui qui est attribué d’office semble bon.
 En effet, le système de contournement des doublons est problématique: 
 Rien ne me notifie si j’attribue un code Hex existant à une icône.
 C’est le code antérieur qui est automatiquement modifié pour éviter le doublon. 
-L’ideal serait d’empêcher la validation en notifiant le doublon.
-**
+L’ideal serait d’empêcher la validation en notifiant le doublon.**
