@@ -1,9 +1,9 @@
-[L’API Fontello ](https://github.com/fontello/fontello#developers-api)
-***
-[Doc pour utiliser le site fontello.com](https://github.com/fontello/fontello/wiki/Help)
-***
-[Paramètres lors de la création de l’icône (via illustrator ou autre)](https://github.com/fontello/fontello/wiki/How-to-use-custom-images#importing-svg-images)
-***
+##[L’API Fontello ](https://github.com/fontello/fontello#developers-api)
+
+##[Doc pour utiliser le site fontello.com](https://github.com/fontello/fontello/wiki/Help)
+
+##[Paramètres lors de la création de l’icône (via illustrator ou autre)](https://github.com/fontello/fontello/wiki/How-to-use-custom-images#importing-svg-images)
+
 
 ## Créer le document SVG avec illustrator CC 
 
@@ -74,14 +74,9 @@ Pour en importer des personnalisées :
 * Dans le html localiser ou créer la balise qui portera l’icône.
 * Dans le css:
 
-`ma_balise.ma_classe{ 
-
-  .mixin_stylant_les_icones; // pour font-family etc… 
-
-}
- ma_balise.ma_classe::before{ 
-
-  content: "/code_hex_icone";
-
-} 
-`
+    ma_balise.ma_classe{ 
+        .mixin_stylant_les_icones; // pour font-family etc… 
+    }
+    ma_balise.ma_classe::before{ 
+        content: "/code_hex_icone";
+    }
