@@ -25,7 +25,6 @@
 * Il est possible d’y ajouter aussi des caractères parmi ceux présentés dans les autres sections, ce sont des caractères conçus par d’autres plateformes célèbres. Il suffit pour cela de les sélectionner.
 * Dans la catégorie "Custom Icons" les icônes sélectionnées peuvent être éditées en cliquant sur le petit crayon qui apparait au survol, ou en utilisant les onglets.
 
-
 * **Il est possible de modifier le nom de class css. Attention ! Problème de contournement des doublon (identique au code Hex décrit plus bas). Le nom par defaut est celui du fichier svg. si ce nom est déjà attribué, c'est le nom de l'élément antérieur qui sera modifié d'office. 
 Cependant dans notre cas les classes n’ont que peu d’importances, hormis le cas de la création dynamique d’un tableau.**
 
@@ -41,7 +40,6 @@ L’ideal serait d’empêcher la validation en notifiant le doublon.**
 * cliquer sur "Download Webfont"
 
 ## Ajouter des icônes svg à une police Fontello existante
-
 
 Sur Fontello, charger la font existante à laquelle l’on souhaite ajouter de nouveaux caractères :
 * Aller sur fontello.com
@@ -60,8 +58,7 @@ Pour en importer des personnalisées :
 * Les nouvelles icônes viennent automatiquement s’ajouter à la suite des "Custom icons". Sélectionner celles qui devront être activés.
 * Eviter de changer les codes Hex.
 * Etre inventif pour éviter les problèmes liés aux doublon de noms (classes).
-
-* > "Download Webfont"
+* "Download Webfont"
 
 ## Modification d'une icône
 
@@ -70,8 +67,7 @@ Pour en importer des personnalisées :
 * Supprimer l'ancienne icône
 * Reporter le code HEX  + mot clés et nom de l'ancienne sur la nouvelle icône
 * Sélectionner l’icône pour l’intégrer à la police
-
-* > Download Webfont
+* Download Webfont
 
 ## Integration au Springboard
 
@@ -79,9 +75,13 @@ Pour en importer des personnalisées :
 * Dans le css:
 
 `ma_balise.ma_classe{ 
+
   .mixin_stylant_les_icones; // pour font-family etc… 
+
 }
- mabalise.maclasse::before{ 
-  content:"/code_hex_icone";
+ ma_balise.ma_classe::before{ 
+
+  content: "/code_hex_icone";
+
 } 
 `
