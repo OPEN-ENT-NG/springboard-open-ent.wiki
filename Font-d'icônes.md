@@ -70,13 +70,14 @@ Pour en importer des personnalisées :
 
 ## Integration au Springboard
 
-* Dans le dossier du projet >assets >themes >leo >font replacer les anciens fichiers de police par les nouveaux, en leur laissant de preference le même nom, autrement, reporter dans le fichier less la bonne valeur du 'src' dans '@font-face'. Garder  `font-family: 'fontello'`
+* Dans le dossier du projet >assets >themes >leo >font replacer les anciens fichiers de police par les nouveaux, en leur laissant de preference le même nom, autrement, reporter dans le fichier less la bonne valeur du 'src' dans '@font-face'. 
+Garder  `font-family: 'fontello'`
 * Dans le html localiser ou créer la balise qui portera l’icône.
 * Dans le less:
 
-    ma_balise.ma_classe{ 
+    `ma_balise.ma_classe{ 
         .mixin_stylant_les_icones; // pour font-family etc… 
     }
     ma_balise.ma_classe::before{ 
         content: "/code_hex_icone";
-    }
+    }`
