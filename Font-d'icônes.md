@@ -95,5 +95,6 @@ la pseudoclasse ::before permet l'insertion de l'icône dans le dom via la propr
 * > Registre d'applications > Paramétrage des applications > Créer une application
 * C'est dans le champs icône que l'on va définir la classe qui sera générée dans le html pour la balise <i>.
 * La convention serait d'écrire le nom de l'appli en minuscules, les espaces remplacés par underscore, et sans article. ex:
+
 Nom : L'appli de mémé
 Icône : appli_meme
