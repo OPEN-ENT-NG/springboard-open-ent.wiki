@@ -70,18 +70,30 @@ Pour en importer des personnalisées :
 
 ## Integration au Springboard
 
-**Attention, pour l'instant les anciens fichiers de font sont conservés dans le dossier font du projet (FontAwsome, Glyphicons-halflings, ancienne Fontello). Les supprimer provoque une erreur javascript. Les fichiers de font pris en compte sont donc temporairement dans le dossier "new_fontello"**
+**Attention, pour l'instant les anciens fichiers de font sont conservés dans le dossier font du projet (FontAwsome, Glyphicons-halflings, ancienne Fontello). Les supprimer provoque une erreur javascript. Les fichiers de font pris en compte sont donc actuellement dans le dossier "fontello.3.6.3" Ce dossier devrait être le seul à terme, et toujours porter le numero de version de font utilisée.**
 
-* Dans le dossier du projet >assets >themes >leo >font replacer les anciens fichiers de police par les nouveaux, en leur laissant de preference le même nom, autrement, reporter dans le fichier less la bonne valeur du 'src' dans '@font-face'. 
+* Dans le dossier du projet >assets >themes >leo >"font.numero.de.version" replacer les anciens fichiers de police par les nouveaux, en leur laissant de preference le même nom, autrement, reporter dans le fichier less la bonne valeur du 'src' dans '@font-face'. 
 Garder  `font-family: 'fontello'`
-* Dans le html localiser ou créer la balise qui portera l’icône.
+* Dans le html localiser ou créer la balise qui portera la nouvelle icône.
 * Dans le less:
 
+.fonticon est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables
+la pseudoclasse ::before permet l'insertion de l'icône dans le dom via la propriété "content";
+
     `ma_balise.ma_classe{ 
-        .mixin_stylant_les_icones; 
-        // pour font-family etc… 
+        .fonticon; 
     } `
 
     `ma_balise.ma_classe::before{ 
         content: "/code_hex_icone";
+        propriété: valeur; (ex: color, vertical-align, font-size...)
     }`
+
+## Création d'un connecteur
+
+* Se connecter dans la console d'admin 
+* > Registre d'applications > Paramétrage des applications > Créer une application
+* C'est dans le champs icône que l'on va définir la classe qui sera générée dans le html pour la balise <i>.
+* La convention serait d'écrire le nom de l'appli en minuscules, les espaces remplacés par underscore, et sans article. ex:
+Nom : L'appli de mémé
+Icône : appli_meme
