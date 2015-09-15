@@ -78,10 +78,10 @@ Garder  `font-family: 'fontello'`
 * Dans le less:
 
     
-    `@font-face{
-       font-family: "fontello";
-       src: url("../font/fontello.numero.de.version/fontello.woff");
-    }`
+     `@font-face{
+         font-family: "fontello";
+         src: url("../font/fontello.numero.de.version/fontello.woff");
+     }`
 
 
 .fonticon est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables
