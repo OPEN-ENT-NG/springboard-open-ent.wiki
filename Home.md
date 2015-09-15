@@ -1,9 +1,9 @@
-# Documentation
+# Installation
 
-## Installation
+# Configuration
 
-## Configuration
+* [Connecteurs](Connecteurs)
 
-## Personnalisation
+# Personnalisation
 
 * [Font d'îcones](Font-d'icônes)
