@@ -6,4 +6,4 @@
 
 ## Personnalisation
 
-* [Font d'îcones]()
+* [Font d'îcones](Font-d'icônes)
