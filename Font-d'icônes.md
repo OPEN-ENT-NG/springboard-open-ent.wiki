@@ -77,10 +77,11 @@ Garder  `font-family: 'fontello'`
 * Dans le html localiser ou créer la balise qui portera la nouvelle icône.
 * Dans le less:
 
+    
     `@font-face{
        font-family: "fontello";
        src: url("../font/fontello.numero.de.version/fontello.woff");
-    } `
+    }`
 
 
 .fonticon est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables
