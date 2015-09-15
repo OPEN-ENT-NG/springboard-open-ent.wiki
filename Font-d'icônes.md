@@ -97,4 +97,5 @@ la pseudoclasse ::before permet l'insertion de l'icône dans le dom via la propr
 * La convention serait d'écrire le nom de l'appli en minuscules, les espaces remplacés par underscore, et sans article. ex:
 
 Nom : L'appli de mémé
+
 Icône : appli_meme
