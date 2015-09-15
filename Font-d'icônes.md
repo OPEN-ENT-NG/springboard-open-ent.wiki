@@ -78,8 +78,8 @@ Garder  `font-family: 'fontello'`
 * Dans le less:
 
     `@font-face {
-       font-family: 'fontello';
-       src: url('../font/fontello.numero.de.version/fontello.woff');
+       font-family: "fontello";
+       src: url("../font/fontello.numero.de.version/fontello.woff");
     } `
 
 
