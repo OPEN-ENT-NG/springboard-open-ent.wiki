@@ -106,3 +106,7 @@ la pseudoclasse ::before permet l'insertion de l'icône dans le dom via la propr
 Nom : L'appli de mémé
 
 Icône : appli_meme
+
+## Valider ses modifications
+
+Faire une pull request 
