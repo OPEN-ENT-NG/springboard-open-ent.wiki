@@ -78,11 +78,12 @@ Garder  `font-family: 'fontello'`
 * Si nécessaire, localiser dans le html où créer la/les balise(s) correspondant aux nouvelles icônes
 * Dans le fichier modules.less:
 
-    
-     `@font-face{
-         font-family: "fontello";
-         src: url("../font/fontello.numero.de.version/fontello.woff");
-     }`
+```css 
+@font-face{
+   font-family: "fontello";
+   src: url("../font/fontello.numero.de.version/fontello.woff");
+}
+```
 
 
 .fonticon est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables.
@@ -91,15 +92,16 @@ La couleur de l'icône est à attribuer selon le contexte:
 Si elles sont toutes de la même couleur, on suit le principe.
 Si le contexte ne fourni pas d'indication, on est libre de choisir une des couleurs de la charte graphique (à consulter dans default/theme.less) et de préférence différente de celle correspondant à "@accent". 
 
-    `ma_balise.ma_classe{ 
-        .fonticon; 
-    } `
+```css
+ma_balise.ma_classe{ 
+    .fonticon; 
+} 
 
-    `ma_balise.ma_classe::before{ 
-        content: "/code_hex_icone";
-        propriété: valeur; (ex: color, vertical-align, font-size...)
-    }`
-
+ma_balise.ma_classe::before{ 
+    content: "/code_hex_icone";
+    propriété: valeur; (ex: color, vertical-align, font-size...)
+}
+```
 ## Création d'un connecteur
 
 * Se connecter dans la console d'admin 
