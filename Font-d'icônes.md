@@ -113,4 +113,4 @@ Icône : appli_meme
 
 ## Valider ses modifications
 
-Faire une pull request 
+Faire impérativement une pull request afin que les modifications soient soumises à validation avant intégration.
