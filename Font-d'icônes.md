@@ -72,10 +72,11 @@ Pour en importer des personnalisées :
 
 **Attention, pour l'instant les anciens fichiers de font sont conservés dans le dossier font du projet (FontAwsome, Glyphicons-halflings, ancienne Fontello). Les supprimer provoque une erreur javascript. Les fichiers de font pris en compte sont donc actuellement dans le dossier "fontello.3.6.3" Ce dossier devrait être le seul à terme, et toujours porter le numero de version de font utilisée.**
 
-* Dans le dossier du projet >assets >themes >leo >"font.numero.de.version" replacer les anciens fichiers de police par les nouveaux, en leur laissant de preference le même nom, autrement, reporter dans le fichier less la bonne valeur du 'src' dans '@font-face'. 
+* Dans le springboard du projet aller dans >assets >themes >leo >"font.numero.de.version"
+Remplacer les anciens fichiers de police par les nouveaux, en leur laissant de préférence le même nom. Autrement, reporter dans le fichier modules.less la bonne valeur 'src' pour '@font-face'
 Garder  `font-family: 'fontello'`
-* Dans le html localiser ou créer la balise qui portera la nouvelle icône.
-* Dans le less:
+* Si nécessaire, localiser dans le html où créer la/les balise(s) correspondant aux nouvelles icônes
+* Dans le fichier modules.less:
 
     
      `@font-face{
@@ -84,8 +85,11 @@ Garder  `font-family: 'fontello'`
      }`
 
 
-.fonticon est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables
+.fonticon est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables.
 la pseudoclasse ::before permet l'insertion de l'icône dans le dom via la propriété "content";
+La couleur de l'icône est à attribuer selon le contexte: 
+Si elles sont toutes de la même couleur, on suit le principe.
+Si le contexte ne fourni pas d'indication, on est libre de choisir une des couleurs de la charte graphique (à consulter dans default/theme.less) et de préférence différente de celle correspondant à "@accent". 
 
     `ma_balise.ma_classe{ 
         .fonticon; 
