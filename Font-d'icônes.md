@@ -73,10 +73,11 @@ Pour en importer des personnalisées :
 **Attention, pour l'instant les anciens fichiers de font sont conservés dans le dossier font du projet (FontAwsome, Glyphicons-halflings, ancienne Fontello). Les supprimer provoque une erreur javascript. Les fichiers de font pris en compte sont donc actuellement dans le dossier "fontello.3.6.3" Ce dossier devrait être le seul à terme, et toujours porter le numero de version de font utilisée.**
 
 * Dans le springboard du projet aller dans >assets >themes >leo >"font.numero.de.version"
-Remplacer les anciens fichiers de police par les nouveaux, en leur laissant de préférence le même nom. Autrement, reporter dans le fichier modules.less la bonne valeur 'src' pour '@font-face'
+Remplacer les anciens fichiers de police par les nouveaux, en leur laissant de préférence le même nom. Autrement, reporter dans le fichier modules.less la bonne valeur 'src' pour '@font-face'.
+Mettre à jour le numero de version de font sur le dossier.
 Garder  `font-family: 'fontello'`
 * Si nécessaire, localiser dans le html où créer la/les balise(s) correspondant aux nouvelles icônes
-* Dans le fichier modules.less:
+* Dans le fichier modules.less mettre à jour le numero de version de la font. Celui-ci doit correspondre au numero de version inscrit sur le dossier:
 
 ```css 
 @font-face{
