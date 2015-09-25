@@ -88,7 +88,8 @@ Garder  `font-family: 'fontello'`
 
 
 .fonticon est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables.
-la pseudoclasse ::before permet l'insertion de l'icône dans le dom via la propriété "content";
+la pseudoclasse ::before permet l'insertion de l'icône dans le dom via la propriété "content".
+Pour la valeur de "content", ne pas oublier l'antislash avant le code hexa pour que celui ci soit interprété.
 La couleur de l'icône est à attribuer selon le contexte: 
 Si elles sont toutes de la même couleur, on suit le principe.
 Si le contexte ne fourni pas d'indication, on est libre de choisir une des couleurs de la charte graphique (à consulter dans default/theme.less) et de préférence différente de celle correspondant à "@accent". 
