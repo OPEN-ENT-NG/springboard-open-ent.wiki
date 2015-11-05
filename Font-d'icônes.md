@@ -57,7 +57,7 @@ Pour en importer des personnalisées :
 * Les nouvelles icônes viennent automatiquement s’ajouter à la suite des "Custom icons". Sélectionner celles qui devront être activés.
 * Eviter de changer les codes Hex.
 * Etre inventif pour éviter les problèmes liés aux doublon de noms (classes).
-* "Download Webfont"
+* cliquer sur "Download Webfont"
 
 ## Modification d'une icône
 
@@ -66,18 +66,21 @@ Pour en importer des personnalisées :
 * Supprimer l'ancienne icône
 * Reporter le code HEX  + mot clés et nom de l'ancienne sur la nouvelle icône
 * Sélectionner l’icône pour l’intégrer à la police
-* Download Webfont
+* cliquer sur "Download Webfont"
 
 ## Integration au Springboard
 
-**Attention, pour l'instant les anciens fichiers de font sont conservés dans le dossier font du projet (FontAwsome, Glyphicons-halflings, ancienne Fontello). Les supprimer provoque une erreur javascript. Les fichiers de font pris en compte sont donc actuellement dans le dossier "fontello.3.6.3" Ce dossier devrait être le seul à terme, et toujours porter le numero de version de font utilisée.**
+**Attention, pour l'instant les anciens fichiers de font sont conservés dans le dossier font du projet (FontAwsome, Glyphicons-halflings, ancienne Fontello). Les supprimer provoque une erreur javascript. Les fichiers de font pris en compte sont donc actuellement dans le dossier "fontello.3.x.x" Ce dossier devrait être le seul à terme, et impérativement porter le numero de version de font utilisée.
+Pour des raisons évidentes de maintenance, il est aussi indispensable que ce dossier contienne le fichier .json à jour afin de produire correctement les versions suivantes**
 
 * Dans le springboard du projet aller dans >assets >themes >leo >"font.numero.de.version"
-Remplacer les anciens fichiers de police par les nouveaux, en leur laissant de préférence le même nom. Autrement, reporter dans le fichier modules.less la bonne valeur 'src' pour '@font-face'.
+Remplacer les anciens fichiers de police par les nouveaux, en leur laissant de préférence le même nom. 
+Remplacer le fichier .json par le nouveau.
 Mettre à jour le numero de version de font sur le dossier.
-Garder  `font-family: 'fontello'`
+Mettre à jour le fichier icons.less :
+* Garder  `font-family: 'fontello'`
 * Si nécessaire, localiser dans le html où créer la/les balise(s) correspondant aux nouvelles icônes
-* Dans le fichier modules.less mettre à jour le numero de version de la font. Celui-ci doit correspondre au numero de version inscrit sur le dossier:
+* Dans le fichier icons.less mettre à jour le numero de version de la font. Celui-ci doit correspondre au nouveau numero de version reporté sur le dossier:
 
 ```css 
 @font-face{
@@ -109,12 +112,12 @@ ma_balise.ma_classe::before{
 * Se connecter dans la console d'admin 
 * > Registre d'applications > Paramétrage des applications > Créer une application
 * C'est dans le champs icône que l'on va définir la classe qui sera générée dans le html pour la balise <i>.
-* La convention serait d'écrire le nom de l'appli en minuscules, les espaces remplacés par underscore, et sans article. ex:
+* La convention serait d'écrire le nom de l'appli en minuscules, les espaces remplacés par underscore, et sans article. exemple:
 
 Nom : L'appli de mémé
 
 Icône : appli_meme
 
-## Valider ses modifications
+## Compiler ses fichier .less en .css
 
-Faire impérativement une pull request afin que les modifications soient soumises à validation avant intégration.
+Pour appliquer ses modifications au projet, faire impérativement une pull request afin que les modifications soient soumises à validation avant intégration.
