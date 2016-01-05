@@ -112,7 +112,7 @@ ma_balise.ma_classe::before{
 * Se connecter dans la console d'admin 
 * > Registre d'applications > Paramétrage des applications > Créer une application
 * C'est dans le champs icône que l'on va définir la classe qui sera générée dans le html pour la balise <i>.
-* La convention serait d'écrire le nom de l'appli en minuscules, les espaces remplacés par underscore, et sans article. exemple:
+* La convention serait d'écrire le nom de l'appli en minuscules, les espaces remplacés par underscore, et sans article ni chiffre. exemple:
 
 Nom : L'appli de mémé
 
