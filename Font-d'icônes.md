@@ -14,34 +14,40 @@
 * Enregistrer-sous au format svg, choisir svg 1.1
 
 ## Mise à jour de la font d’icônes via IcoMoon
-Si vous utilisez le site pour la 1ère fois 
-Se rendre sur le site de l'appli icomoon.io.
-Cliquer dans le menu en haut à gauche et se rendre dans la rubrique “Manage Projects”.
-Cliquer sur “Import Project” et sélectionner le fichier “selection.json” qui se trouve dans le dossier “font” > “{ma-font}” thème du projet.
-Le Projet est désormais à jour et affiche les sets enregistrés ainsi que les icônes sélectionnées. 
+Si vous utilisez le site pour la 1ère fois :
+
+* Se rendre sur le site de l'appli icomoon.io.
+* Cliquer dans le menu en haut à gauche et se rendre dans la rubrique “Manage Projects”.
+* Cliquer sur “Import Project” et sélectionner le fichier “selection.json” qui se trouve dans le dossier “font” > “{ma-font}” thème parent du projet.
+* Le Projet est désormais à jour et affiche les sets enregistrés ainsi que les icônes sélectionnées. 
 
 ## Importer une icône SVG  
 
-S’assurer que la version la plus récente est chargée en uploadant le fichier “selection.json”.
-Cliquer sur l'icône de menu à droite du set dans lequel on souhaite ajouter l'icône.
-Cliquer sur “Import to set”
-Choisir la ou les icônes à uploader
-Dans le Menu bandeau au bas de l’écran cliquer sur l’onglet “Generate font”
-Dans ce même onglet, cliquer maintenant sur “Download”.
-Une fois le dossier téléchargé, mettre à jour l'ensemble du dossier dans le thème
+* S’assurer que la version la plus récente est chargée en uploadant systématiquement le fichier “selection.json”.
+* Cliquer sur l'icône de menu à droite du set dans lequel on souhaite ajouter l'icône.
+* Cliquer sur “Import to set”.
+* Choisir la ou les icônes à uploader.
+* Dans le Menu bandeau au bas de l’écran cliquer sur l’onglet “Generate font”.
+* Dans ce même onglet, cliquer maintenant sur “Download”.
+* Une fois le dossier téléchargé, mettre à jour l'ensemble du dossier en le copiant dans le thème parent à la place de l'ancien.
+* Faire une pull-request pour demander la mise à jour du thème.
 
 
 
 
 ## Integration au Springboard
 
+Integrer la ou les nouvelles icônes dans le fichier scss approprié: 
+(thème parent > css > icons > choisir le fichier approprié).
+"@include fonticon" est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables.
+Ce mixin est par défaut attribué à tous les tags "<i>"
+la pseudoclasse "::before" permet l'insertion de l'icône dans le dom via la propriété "content".
+Pour identifier le code hexa correspondant à une icône, deux possibilités:
+* Ouvrir le fichier "demo.html" du dossier de la font.
+* Via l'onglet "generate font" de L'API IcoMoon (champ de recherche disponible)
 
-.fonticon est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables.
-la pseudoclasse ::before permet l'insertion de l'icône dans le dom via la propriété "content".
-Pour la valeur de "content", ne pas oublier l'antislash avant le code hexa pour que celui ci soit interprété.
 La couleur de l'icône est à attribuer selon le contexte: 
-Si elles sont toutes de la même couleur, on suit le principe.
-Si le contexte ne fourni pas d'indication, on est libre de choisir une des couleurs de la charte graphique (à consulter dans _variables.scss) et de préférence différente de celle correspondant à "@accent". 
+Si le contexte ne fourni pas d'indication, on est libre de choisir une des couleurs de la charte graphique (à consulter dans le fichier _variables.scss) et de préférence une qui soit différente de "@accent" ou celle des :hover par défaut. 
 
 ```css
 ma_balise.ma_classe::before{ 
