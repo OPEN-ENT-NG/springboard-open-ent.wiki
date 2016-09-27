@@ -40,7 +40,7 @@ Si vous utilisez le site pour la 1ère fois :
 Integrer la ou les nouvelles icônes dans le fichier scss approprié: 
 (thème parent > css > icons > choisir le fichier approprié).
 "@include fonticon" est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables.
-Ce mixin est par défaut attribué à tous les tags "<i>"
+Ce mixin est par défaut attribué à tous les tags "i"
 la pseudoclasse "::before" permet l'insertion de l'icône dans le dom via la propriété "content".
 
 Pour identifier le code hexa correspondant à une icône, deux possibilités:
