@@ -42,6 +42,7 @@ Integrer la ou les nouvelles icônes dans le fichier scss approprié:
 "@include fonticon" est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables.
 Ce mixin est par défaut attribué à tous les tags "<i>"
 la pseudoclasse "::before" permet l'insertion de l'icône dans le dom via la propriété "content".
+
 Pour identifier le code hexa correspondant à une icône, deux possibilités:
 * Ouvrir le fichier "demo.html" du dossier de la font.
 * Via l'onglet "generate font" de L'API IcoMoon (champ de recherche disponible)
