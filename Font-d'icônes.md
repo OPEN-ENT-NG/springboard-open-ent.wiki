@@ -38,9 +38,13 @@ Si vous utilisez le site pour la 1ère fois :
 ## Integration au Springboard
 
 Integrer la ou les nouvelles icônes dans le fichier scss approprié:
+
 (thème parent > css > icons > choisir le fichier approprié).
+
 "@include fonticon" est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables.
+
 Ce mixin est par défaut attribué à tous les tags "i".
+
 La pseudoclasse "::before" permet l'insertion de l'icône dans le dom via la propriété "content".
 
 Pour identifier le code hexa correspondant à une icône, deux possibilités:
@@ -48,6 +52,7 @@ Pour identifier le code hexa correspondant à une icône, deux possibilités:
 * Via l'onglet "generate font" de L'API IcoMoon (champ de recherche disponible)
 
 La couleur de l'icône est à attribuer selon le contexte: 
+
 Si le contexte ne fourni pas d'indication, on est libre de choisir une des couleurs de la charte graphique (à consulter dans le fichier _variables.scss) et de préférence une qui soit différente de "@accent" ou celle des :hover par défaut. 
 
 ```css
