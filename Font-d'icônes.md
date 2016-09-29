@@ -30,7 +30,6 @@ Si vous utilisez le site pour la 1ère fois :
 * Dans le Menu bandeau au bas de l’écran cliquer sur l’onglet “Generate font”.
 * Dans ce même onglet, cliquer maintenant sur “Download”.
 * Une fois le dossier téléchargé, mettre à jour l'ensemble du dossier en le copiant dans le thème parent à la place de l'ancien.
-* Faire une pull-request pour demander la mise à jour du thème.
 
 
 
@@ -71,3 +70,5 @@ ma_balise.ma_classe::before{
 Nom : L'appli de mémé
 
 Icône : appli_meme
+
+## Faire une pull-request pour demander la mise à jour du thème.
