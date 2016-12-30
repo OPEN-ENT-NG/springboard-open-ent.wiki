@@ -38,7 +38,8 @@ Si vous utilisez le site pour la 1ère fois :
 
 Integrer la ou les nouvelles icônes dans le fichier scss approprié:
 
-(thème parent > css > icons > choisir le fichier approprié).
+thème parent > css > icons > choisir le fichier approprié 
+(en fonction du type de contenu picto, apps ou connecteur par exemple)
 
 "@include fonticon" est le mixin utilisé pour attribuer la police ainsi que d'autres styles invariables.
 
