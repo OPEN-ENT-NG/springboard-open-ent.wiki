@@ -18,7 +18,7 @@ Si vous utilisez le site pour la 1ère fois :
 
 * Se rendre sur le site de l'appli icomoon.io.
 * Cliquer dans le menu en haut à gauche et se rendre dans la rubrique “Manage Projects”.
-* Cliquer sur “Import Project” et sélectionner le fichier “selection.json” qui se trouve dans le dossier “font” > “{ma-font}” thème parent du projet.
+* Cliquer sur “Import Project” et sélectionner le fichier “selection.json” qui se trouve dans le dossier “font” > “generic-icons” du projet <https://github.com/entcore/css-lib/tree/dev>.
 * Le Projet est désormais à jour et affiche les sets enregistrés ainsi que les icônes sélectionnées. 
 
 ## Importer une icône SVG  
@@ -29,7 +29,7 @@ Si vous utilisez le site pour la 1ère fois :
 * Choisir la ou les icônes à uploader.
 * Dans le Menu bandeau au bas de l’écran cliquer sur l’onglet “Generate font”.
 * Dans ce même onglet, cliquer maintenant sur “Download”.
-* Une fois le dossier téléchargé, mettre à jour l'ensemble du dossier en le copiant dans le thème parent à la place de l'ancien.
+* Une fois le dossier téléchargé, mettre à jour l'ensemble du dossier en en copiant le contenu dans le dossier "font" > "generic-icons" du projet <https://github.com/entcore/css-lib/tree/dev>.
 
 
 
