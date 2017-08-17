@@ -2,7 +2,7 @@
 
 ## 1 - Créer le document SVG avec illustrator CC 
 
-__(si vous avez déjà une icône svg, passez directement à l'étape 2)
+**(si vous avez déjà une icône svg, passez directement à l'étape 2)**
 
 [Paramètres lors de la création de l’icône (via illustrator ou autre)](https://icomoon.io/#docs/importing)
 
@@ -16,7 +16,7 @@ __(si vous avez déjà une icône svg, passez directement à l'étape 2)
 * Enregistrer-sous au format svg, choisir svg 1.1
 
 ## 2 - Mise à jour de la font d’icônes via IcoMoon
-__Si vous utilisez le site pour la 1ère fois :
+**Si vous utilisez le site pour la 1ère fois :**
 
 * Assurez vous d'avoir la dernière version à jour du project [generic-icons﻿](https://github.com/entcore/generic-icons) (branche master), le cloner si besoin.
 * Se rendre sur le site de l'appli [Icomoon.io](https://icomoon.io/app).
