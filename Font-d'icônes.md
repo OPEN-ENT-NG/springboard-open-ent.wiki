@@ -16,9 +16,10 @@
 ## Mise à jour de la font d’icônes via IcoMoon
 Si vous utilisez le site pour la 1ère fois :
 
+* Assurez vous d'avoir la dernière version à jour du project [generic-icons﻿](https://github.com/entcore/generic-icons) (branche master)
 * Se rendre sur le site de l'appli icomoon.io.
 * Cliquer dans le menu en haut à gauche et se rendre dans la rubrique “Manage Projects”.
-* Cliquer sur “Import Project” et sélectionner le fichier “selection.json” qui se trouve dans le projet  <https://github.com/entcore/generic-icons>. 
+* Cliquer sur “Import Project” et sélectionner le fichier “selection.json” qui se trouve dans le projet  [generic-icons﻿](https://github.com/entcore/generic-icons). 
 * Le Projet est désormais à jour et affiche les sets enregistrés ainsi que les icônes sélectionnées. 
 
 ## Importer une icône SVG  
