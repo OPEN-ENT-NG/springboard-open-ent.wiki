@@ -18,7 +18,7 @@ Si vous utilisez le site pour la 1ère fois :
 
 * Se rendre sur le site de l'appli icomoon.io.
 * Cliquer dans le menu en haut à gauche et se rendre dans la rubrique “Manage Projects”.
-* Cliquer sur “Import Project” et sélectionner le fichier “selection.json” qui se trouve dans le dossier “font” > “generic-icons” du projet <https://github.com/entcore/css-lib/tree/dev>.
+* Cliquer sur “Import Project” et sélectionner le fichier “selection.json” qui se trouve dans le projet  <https://github.com/entcore/generic-icons>. 
 * Le Projet est désormais à jour et affiche les sets enregistrés ainsi que les icônes sélectionnées. 
 
 ## Importer une icône SVG  
