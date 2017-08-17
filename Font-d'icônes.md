@@ -16,7 +16,7 @@
 ## Mise à jour de la font d’icônes via IcoMoon
 Si vous utilisez le site pour la 1ère fois :
 
-* Assurez vous d'avoir la dernière version à jour du project [generic-icons﻿](https://github.com/entcore/generic-icons) (branche master)
+* Assurez vous d'avoir la dernière version à jour du project [generic-icons﻿](https://github.com/entcore/generic-icons) (branche master), le cloner si besoin.
 * Se rendre sur le site de l'appli [Icomoon.io](https://icomoon.io/app).
 * Cliquer dans le menu en haut à gauche et se rendre dans la rubrique “Manage Projects”.
 * Cliquer sur “Import Project” et sélectionner le fichier “selection.json” qui se trouve dans le projet  [generic-icons﻿](https://github.com/entcore/generic-icons). 
@@ -30,7 +30,7 @@ Si vous utilisez le site pour la 1ère fois :
 * Choisir la ou les icônes à uploader.
 * Dans le Menu bandeau au bas de l’écran cliquer sur l’onglet “Generate font”.
 * Dans ce même onglet, cliquer maintenant sur “Download”.
-* Une fois le dossier téléchargé, mettre à jour l'ensemble du dossier en en copiant le contenu dans le dossier "font" > "generic-icons" du projet <https://github.com/entcore/css-lib/tree/dev>.
+* Une fois le dossier téléchargé, le dézipper, et écraser le contenu du projet generic-icons initial avec celui-ci
 
 
 
