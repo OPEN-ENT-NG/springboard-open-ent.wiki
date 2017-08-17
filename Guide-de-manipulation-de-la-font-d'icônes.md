@@ -1,6 +1,8 @@
 ####[Voir L’API IcoMoon ](https://icomoon.io/app/#/select)
 
-## Créer le document SVG avec illustrator CC 
+## 1 - Créer le document SVG avec illustrator CC 
+
+__(si vous avez déjà une icône svg, passez directement à l'étape 2)
 
 [Paramètres lors de la création de l’icône (via illustrator ou autre)](https://icomoon.io/#docs/importing)
 
@@ -13,8 +15,8 @@
 * Et finalement appliquer une couleur de fond noire au dessin (et pas de contours)
 * Enregistrer-sous au format svg, choisir svg 1.1
 
-## Mise à jour de la font d’icônes via IcoMoon
-Si vous utilisez le site pour la 1ère fois :
+## 2 - Mise à jour de la font d’icônes via IcoMoon
+__Si vous utilisez le site pour la 1ère fois :
 
 * Assurez vous d'avoir la dernière version à jour du project [generic-icons﻿](https://github.com/entcore/generic-icons) (branche master), le cloner si besoin.
 * Se rendre sur le site de l'appli [Icomoon.io](https://icomoon.io/app).
@@ -22,7 +24,7 @@ Si vous utilisez le site pour la 1ère fois :
 * Cliquer sur “Import Project” et sélectionner le fichier “selection.json” qui se trouve dans le projet  [generic-icons﻿](https://github.com/entcore/generic-icons). 
 * Le Projet est désormais à jour et affiche les sets enregistrés ainsi que les icônes sélectionnées. 
 
-## Importer une icône SVG  
+## 3 - Importer une icône SVG  
 
 * S’assurer que la version la plus récente est chargée en uploadant systématiquement le fichier “selection.json”.
 * Cliquer sur l'icône de menu à droite du set dans lequel on souhaite ajouter l'icône.
@@ -35,7 +37,7 @@ Si vous utilisez le site pour la 1ère fois :
 
 
 
-## Integration au Springboard
+## 4 - Integration au Springboard
 
 Integrer la ou les nouvelles icônes dans le fichier scss approprié:
 
@@ -62,7 +64,7 @@ ma_balise.ma_classe::before{
     propriété: valeur; (ex: color, vertical-align, font-size...)
 }
 ```
-## Création d'un connecteur
+## Cas particulier - Création d'un connecteur
 
 * Se connecter dans la console d'admin 
 * > Registre d'applications > Paramétrage des applications > Créer une application
@@ -73,4 +75,4 @@ Nom : L'appli de mémé
 
 Icône : appli_meme
 
-## Faire une pull-request pour demander la mise à jour du thème.
+## 5 - Faire une pull-request pour demander la mise à jour de la font.
